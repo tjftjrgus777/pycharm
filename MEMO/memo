@@ -1,0 +1,7 @@
+
+
+IndexError: list index out of range
+없는 인덱스 번호에 접근할때 이 에러가 발생함
+TypeError: can only assign an iterable
+KeyError: 'five' 사전에 있지도 않은 키를 넣었을때 에러 발생함
+ZeroDivisionError: 어떤수를 0으로 나누었을때

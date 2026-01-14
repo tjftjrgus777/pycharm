@@ -1,0 +1,427 @@
+
+폴더 하이라이트
+파이썬 코드는 도서 관리 프로그램의 예외 처리 및 기본 기능(등록, 조회, 검색, 수정, 삭제, 파일 저장) 구현을 보여줍니다.
+
+class Book:
+    def __init__(self,title,author,price):
+        self.title = title
+        self.author = author
+        self.price = price
+
+class BookManager:
+    def __init__(self):
+        self.books = [[a,b,1],[c,d,2]] # Book 객체 들어가는 자리
+
+    def add_book(self,title,author,price):
+        # 넘어온 3가지를 Book객체로 만들어서  books에 추가
+
+    def show_all(self):
+        # 사전에 있는 전체 도서 출력
+    def find_book(self):
+        pass
+
+def main():
+
+    while True:
+        print('[도서 관리 프로그램]')
+        print('1. 도서 등록')
+        print('2. 전체 도서 보기')
+        print('3. 도서 검색')
+        print('4. 도서 삭제')
+        print('5. 도서 가격 수정')
+        print('6. 파일 저장')
+        print('7. 종료')
+
+        choice = input('메뉴 선택 : ')
+        if choice == '1':
+            도서 제목 입력 : 제목이 5글자 이상이면 에러
+            저자 입력 :
+            가격 입력: 가격은 숫자로만 입력
+            BookManager의 add_book으로 넘기기
+main()
+
+
+저장된 파일이 없습니다. 새로 시작합니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 2
+등록된 도서가 없습니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 1
+도서 제목: ㄴㅇㄹㄴㄹㄴㄹㄴㄹ
+도서 제목 5글자 미만 입력 가능
+도서 제목: 파이썬
+저자: 윤아
+가격 (숫자만): ㄴ아ㅓㄹ니
+가격은 숫자로 입력해야 합니다.
+
+가격 (숫자만): 1000
+책이 등록되었습니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 1
+도서 제목: 자바
+저자: 태연
+가격 (숫자만): 4000
+책이 등록되었습니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 2
+
+전체 도서 목록:
+제목: 파이썬 |  저자: 윤아 |  가격: 1000원
+제목: 자바 |  저자: 태연 |  가격: 4000원
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 3
+검색할 도서 제목 키워드: ㄴㅇㄴㅇㄹ
+'ㄴㅇㄴㅇㄹ'에 해당하는 도서를 찾을 수 없습니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 3
+검색할 도서 제목 키워드: 자바
+
+ '자바' 검색 결과:
+제목: 자바 |  저자: 태연 |  가격: 4000원
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 4
+삭제할 도서 제목: ㄴㅇㄹㄴㄹ
+'ㄴㅇㄹㄴㄹ' 도서를 찾을 수 없습니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 4
+삭제할 도서 제목: 자바
+'자바' 도서가 삭제되었습니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 2
+
+전체 도서 목록:
+제목: 파이썬 |  저자: 윤아 |  가격: 1000원
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 5
+수정할 도서 제목: ㄴㅇㄹㄴㄹ
+'ㄴㅇㄹㄴㄹ' 도서를 찾을 수 없습니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 2
+
+전체 도서 목록:
+제목: 파이썬 |  저자: 윤아 |  가격: 1000원
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 5
+수정할 도서 제목: 파이썬
+
+가격 (숫자만): 가격은 숫자로 입력해야 합니다.
+
+가격 (숫자만): 3000
+'파이썬'의 가격이 수정되었습니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 2
+
+전체 도서 목록:
+제목: 파이썬 |  저자: 윤아 |  가격: 3000원
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 6
+ 텍스트 파일로 저장되었습니다.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 8
+올바른 메뉴 번호를 입력하세요.
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 7
+프로그램 종료
+
+Process finished with exit code 0
+
+-------------------------------------
+
+텍스트 파일에서 데이터가 불러왔습니다.=>사전에 넣고 시작하기
+
+[도서 관리 시스템]
+1. 도서 등록
+2. 전체 도서 보기
+3. 도서 검색
+4. 도서 삭제
+5. 도서 가격 수정
+6. 파일 저장
+7. 종료
+메뉴 선택 (1~7): 2
+
+전체 도서 목록:
+제목: 파이썬 |  저자: 윤아 |  가격: 3000원
+
+////////////////////////////////////////////////////////////////////
+
+# class Book:
+#     def __init__(self,title,author,price):
+#         self.title = title
+#         self.author = author
+#         self.price = price
+#
+# class BookManager:
+#     def __init__(self):
+#         self.books = [[a,b,1],[c,d,2]] # Book 객체 들어가는 자리
+#
+#     def add_book(self,title,author,price):
+#         # 넘어온 3가지를 Book객체로 만들어서  books에 추가
+#
+#     def show_all(self):
+#         # 사전에 있는 전체 도서 출력
+#     def find_book(self):
+#         pass
+#
+# def main():
+#
+#     while True:
+#         print('[도서 관리 프로그램]')
+#         print('1. 도서 등록')
+#         print('2. 전체 도서 보기')
+#         print('3. 도서 검색')
+#         print('4. 도서 삭제')
+#         print('5. 도서 가격 수정')
+#         print('6. 파일 저장')
+#         print('7. 종료')
+#
+#         choice = input('메뉴 선택 : ')
+#         if choice == '1':
+#             도서 제목 입력 : 제목이 5글자 이상이면 에러
+#             저자 입력 :
+#             가격 입력: 가격은 숫자로만 입력
+#             BookManager의 add_book으로 넘기기
+# main()
+
+
+
+
+
+
+
+
+
+import os
+
+books = []
+class Book:
+    def __init__(self,title,author,price):
+        self.title = title
+        self.author = author
+        self.price = price
+
+class BookManager:
+    def __init__(self):
+        pass
+        # self.books = [[a,b,1],[c,d,2]] # Book 객체 들어가는 자리
+
+    def add_book(self,book):
+        self.book = book
+        with open(FileName,'a',encoding='utf-8') as fa:
+            fa.write(f"제목: {book.title} | 저자: {book.author} | 가격: {book.price}\n")
+
+
+        # 넘어온 3가지를 Book객체로 만들어서  books에 추가
+
+    def show_all(self):
+        with open(FileName,'r',encoding='utf-8') as fr:
+            print(fr.read())
+        # 사전에 있는 전체 도서 출력
+    def find_book(self):
+        pass
+
+book = []
+FileName = 'books.txt'
+bm = BookManager()
+def main():
+    # if not os.path(FileName).exists():
+    #     print("저장된 파일이 없습니다. 새로 시작합니다.")
+    # else:
+    while True:
+        print('[도서 관리 프로그램]')
+        print('1. 도서 등록')
+        print('2. 전체 도서 보기')
+        print('3. 도서 검색')
+        print('4. 도서 삭제')
+        print('5. 도서 가격 수정')
+        print('6. 파일 저장')
+        print('7. 종료')
+
+        choice = input('메뉴 선택 (1~7): ')
+        if choice == '1':
+            while True:
+                try:
+                    title = input('도서 제목 입력')
+                    if len(title) >= 5:
+                        raise Exception
+                except Exception as e:
+                    print("5글자 미만 입력 가능")
+                else:
+                    break
+            author = input("저자: ")
+            while True:
+                price = input("가격 (숫자만): ")
+                try:
+                    price = float(price)
+                except ValueError:
+                    print("가격은 숫자로 입력해야 합니다.")
+                else:
+                    break
+            book = Book(title,author,price)
+            bm.add_book(book)
+        if choice == '2':
+            try:
+                bm.book
+            except AttributeError:
+                print("등록된 도서가 없습니다.")
+            else:
+                bm.show_all()
+        if choice == '3':
+            found = False
+            search_title = input("검색할 도서 제목 키워드: ")
+            with open(FileName, 'r', encoding='utf-8') as fr:
+                for line in fr.readlines():
+                    l = line.strip().split('|')
+                    l1 =l[0].split(" ")
+                    title = l1[1]
+                    if search_title == title:
+                        print(line)
+                        found = True
+                        break
+                if not found:
+                    print(f"{search_title}에 해당하는 도서를 찾을 수 없습니다.")
+        if choice == '4':
+            pass
+        if choice == '5':
+            pass
+        if choice == '6':
+            pass
+        if choice == '7':
+            pass
+        else:
+            pass
+
+
+
+main()
+
+
+
+
+

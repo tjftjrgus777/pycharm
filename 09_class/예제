@@ -1,0 +1,28 @@
+class Book:
+    title
+    isbn # 책 고유번호
+
+class PagerBook(Book:
+    shelf
+
+
+class EBook(Book):
+    file_type
+
+class Library:
+    name
+    books = []  # 종이책, 전자책 추가
+
+
+PagerBook과 EBook 모두 생성자 통해서 변수에 초기화
+종이책 : 3가지 출력
+전자책 : 3가지 출력
+책 제목 title
+책 고유번호isbn
+종이책 위치(shelf):
+전자책 형식(file_type):
+
+Library('메타빌드 도서관')
+도서관에 전체 책 정보 출력
+파이썬 12345_111-A
+자바 9876_pdf
